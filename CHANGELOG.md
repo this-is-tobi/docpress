@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.15.4](https://github.com/this-is-tobi/docpress/compare/v0.15.3...v0.15.4) (2026-11-30)
+
+
+### Dependencies
+
+* **deps:** update non-major dependencies ([e61f5cd](https://github.com/this-is-tobi/docpress/commit/e61f5cddbd332b79dd3db03bddb05e9ea99b4732))
+
 ## [0.15.3](https://github.com/this-is-tobi/docpress/compare/v0.15.2...v0.15.3) (2026-11-22)
 
 
