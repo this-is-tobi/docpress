@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.15.5](https://github.com/this-is-tobi/docpress/compare/v0.15.4...v0.15.5) (2026-12-01)
+
+
+### Dependencies
+
+* **deps:** lock file maintenance ([42e3966](https://github.com/this-is-tobi/docpress/commit/42e3966b8aa37b4053096017cecf89e4f57953aa))
+
 ## [0.15.4](https://github.com/this-is-tobi/docpress/compare/v0.15.3...v0.15.4) (2026-11-30)
 
 
