@@ -25,7 +25,7 @@ jobs:
   # the whole lifetime of a long-lived PR instead of only at close.
   clean-orphaned-images:
     if: ${{ github.event_name == 'pull_request' && github.event.action == 'synchronize' }}
-    uses: this-is-tobi/github-workflows/.github/workflows/clean-images.yml@604ddef08348fc274f486e396272fbac2f19de61 # v0.48.7
+    uses: this-is-tobi/github-workflows/.github/workflows/clean-images.yml@51af252447da2f98d4fa2f15a441a9eacafaf7e0 # v0.48.9
     permissions:
       packages: write
     with:
@@ -36,7 +36,7 @@ jobs:
   # Runs once the PR closes: drop its Actions cache entries ...
   clean-cache:
     if: ${{ github.event_name != 'pull_request' || github.event.action == 'closed' }}
-    uses: this-is-tobi/github-workflows/.github/workflows/clean-cache.yml@604ddef08348fc274f486e396272fbac2f19de61 # v0.48.7
+    uses: this-is-tobi/github-workflows/.github/workflows/clean-cache.yml@51af252447da2f98d4fa2f15a441a9eacafaf7e0 # v0.48.9
     permissions:
       actions: write
     with:
@@ -46,7 +46,7 @@ jobs:
   # ... and the final build's image, plus its per-arch children.
   clean-images:
     if: ${{ github.event_name != 'pull_request' || github.event.action == 'closed' }}
-    uses: this-is-tobi/github-workflows/.github/workflows/clean-images.yml@604ddef08348fc274f486e396272fbac2f19de61 # v0.48.7
+    uses: this-is-tobi/github-workflows/.github/workflows/clean-images.yml@51af252447da2f98d4fa2f15a441a9eacafaf7e0 # v0.48.9
     permissions:
       packages: write
     with:

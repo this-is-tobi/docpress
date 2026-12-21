@@ -27,7 +27,7 @@ jobs:
       run: echo "BUN_VERSION=$(sed -n 's/^bun = "\(.*\)"/\1/p' mise.toml)" >> "$GITHUB_OUTPUT"
 
   release:
-    uses: this-is-tobi/github-workflows/.github/workflows/release-app.yml@604ddef08348fc274f486e396272fbac2f19de61 # v0.48.7
+    uses: this-is-tobi/github-workflows/.github/workflows/release-app.yml@51af252447da2f98d4fa2f15a441a9eacafaf7e0 # v0.48.9
     permissions:
       contents: write
       issues: write
@@ -39,7 +39,7 @@ jobs:
       APP_PRIVATE_KEY: ${{ secrets.APP_PRIVATE_KEY }}
 
   npm:
-    uses: this-is-tobi/github-workflows/.github/workflows/release-npm.yml@604ddef08348fc274f486e396272fbac2f19de61 # v0.48.7
+    uses: this-is-tobi/github-workflows/.github/workflows/release-npm.yml@51af252447da2f98d4fa2f15a441a9eacafaf7e0 # v0.48.9
     if: ${{ needs.release.outputs.release-created == 'true' }}
     needs:
     - expose-vars
@@ -58,7 +58,7 @@ jobs:
     # registered for this repository and workflow file, via id-token: write
 
   docker:
-    uses: this-is-tobi/github-workflows/.github/workflows/build-docker.yml@604ddef08348fc274f486e396272fbac2f19de61 # v0.48.7
+    uses: this-is-tobi/github-workflows/.github/workflows/build-docker.yml@51af252447da2f98d4fa2f15a441a9eacafaf7e0 # v0.48.9
     if: ${{ needs.release.outputs.release-created == 'true' }}
     needs:
     - release
@@ -77,7 +77,7 @@ jobs:
   # SLSA provenance (GitHub attestation), SPDX SBOM and keyless cosign signature
   # for the released image, verifiable with `gh attestation verify` and `cosign`.
   attest:
-    uses: this-is-tobi/github-workflows/.github/workflows/attest-docker.yml@604ddef08348fc274f486e396272fbac2f19de61 # v0.48.7
+    uses: this-is-tobi/github-workflows/.github/workflows/attest-docker.yml@51af252447da2f98d4fa2f15a441a9eacafaf7e0 # v0.48.9
     needs:
     - docker
     permissions:
