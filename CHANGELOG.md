@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.15.9](https://github.com/this-is-tobi/docpress/compare/v0.15.8...v0.15.9) (2026-12-28)
+
+
+### Dependencies
+
+* **deps:** update bun to v1.5.0 ([211ea4c](https://github.com/this-is-tobi/docpress/commit/211ea4c7c85a7db6c3b0450337e20c39dc985f9b))
+* **deps:** update non-major dependencies ([20119ed](https://github.com/this-is-tobi/docpress/commit/20119ed7d18f90458838e1673d2434dd9b7a162f))
+
 ## [0.15.8](https://github.com/this-is-tobi/docpress/compare/v0.15.7...v0.15.8) (2026-12-21)
 
 
