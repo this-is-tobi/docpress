@@ -50,9 +50,11 @@
       "groupName": "bun"
     },
     {
-      "description": "No wait for our own reusable workflows: a fix released there has to reach this repository at once",
+      "description": "No wait for our own reusable workflows: a fix released there has to reach this repository at once. In a group of their own, because a pull request shared with other updates follows the weekly schedule of those",
       "matchDepNames": ["this-is-tobi/github-workflows"],
-      "minimumReleaseAge": null
+      "groupName": "reusable workflows",
+      "minimumReleaseAge": null,
+      "schedule": ["at any time"]
     },
     {
       "description": "Lock file maintenance has no release timestamp for Renovate to age, so with minimumReleaseAge set its renovate/stability-days status stays pending forever. bun enforces the same age itself while it regenerates bun.lock (bunfig.toml), which is the check that actually protects the lock file",
